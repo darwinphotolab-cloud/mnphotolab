@@ -1,0 +1,7 @@
+{
+  "name": "SIGNATURE MNDesign Photo",
+  "description": "Luxury Fine-Art AI Photo Processing Suite with Alpha Pro Matting V14 technology.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
